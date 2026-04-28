@@ -16,6 +16,9 @@ public class Main {
             return Integer.compare(c1.getAge(), c2.getAge());
         });
         Printer.print(cats);
+
+        cats.removeIf(cat -> cat.getColor() == Cat.Color.GRAY);
+        Printer.print(cats);
     }
 
 }
