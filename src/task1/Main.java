@@ -19,6 +19,8 @@ public class Main {
 
         cats.removeIf(cat -> cat.getColor() == Cat.Color.GRAY);
         Printer.print(cats);
+
+
     }
 
 }
