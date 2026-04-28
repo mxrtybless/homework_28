@@ -17,6 +17,9 @@ public class Main {
         cats.add(new ActiveCat(() -> ActiveCat.sleep()));
         cats.add(new ActiveCat(() -> ActiveCat.eat()));
         // добавьте ещё два-три кота, с совершенно другими действиями
+        cats.add(new ActiveCat(ActiveCat::play));
+        cats.add(new ActiveCat(ActiveCat::run));
+        cats.add(new ActiveCat(ActiveCat::lookOutWindow));
 
         cats.forEach(ActiveCat::doAction);
     }

@@ -50,5 +50,17 @@ public final class ActiveCat {
     public static String eat() {
         return "Я кушаю!";
     }
+
+    public static String play() {
+        return "Я играю!";
+    }
+
+    public static String run() {
+        return "Я бегаю!";
+    }
+
+    public static String lookOutWindow() {
+        return "Я смотрю в окно!";
+    }
     /*****/
 }
